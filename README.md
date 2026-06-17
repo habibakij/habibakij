@@ -8,7 +8,7 @@
 <p align="center">
   <a href="https://linkedin.com/in/akij-mia"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="mailto:akijmia.dev@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-  <a href="https://akij-portfolio.vercel.app"><img width="100" height="28" alt="image" src="https://github.com/user-attachments/assets/38e871c8-26d0-4bba-85ed-3f7a7a97f397" /></a>
+  <a href="https://akij-portfolio.vercel.app"><img width="100" height="28" alt="portfolio" src="https://github.com/user-attachments/assets/40823524-ca11-4e88-970b-751210637673"/></a>
 </p>
 
 ---
@@ -106,7 +106,7 @@ I believe true senior engineering lies in systemic structure rather than syntax 
 * **Description:** A high-security financial and stock brokerage application providing users with real-time portfolio tracking, market insights, and secure trading capabilities.
 * **Stack:** Flutter, Dart, Secure Storage, Local Authentication, Charts/Analytics Engine.
 * **Highlight:** Integrated custom caching and secure real-time data streaming to display live market updates seamlessly, even under fluctuating network conditions.
-<p>For more visit: <i>https://akij-portfolio.vercel.app</i>i</p>
+<p>For more visit: <i>https://akij-portfolio.vercel.app</i></p>
 
 <!-- CONNECT WITH ME -->
 ## 🤝 Connect & Network
