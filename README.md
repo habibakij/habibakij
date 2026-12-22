@@ -8,7 +8,7 @@
 <p align="center">
   <a href="https://linkedin.com/in/akij-mia"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="mailto:akijmia.dev@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-  <a href="https://akij-portfolio.vercel.app"><img width="100" height="28" alt="portfolio" src="https://github.com/user-attachments/assets/40823524-ca11-4e88-970b-751210637673"/></a>
+  <a href="https://dev-akij.vercel.app"><img width="100" height="28" alt="portfolio" src="https://github.com/user-attachments/assets/40823524-ca11-4e88-970b-751210637673"/></a>
 </p>
 
 ---
