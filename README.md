@@ -1,7 +1,7 @@
 <!-- HEADER & HERO SECTION -->
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=39FF14&center=true&vCenter=true&width=500&lines=Senior+Mobile+Application+Developer;Flutter+%26+Cross-Platform+Expert;Aspiring+Software+Architect;Clean+Code+Evangelist" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=39FF14&center=true&vCenter=true&width=500&lines=Mobile+Engineer;Flutter+%26+Cross-Platform+Expert;Aspiring+Software+Architect;Clean+Code+Evangelist" alt="Typing SVG" />
   </a>
 </p>
 
