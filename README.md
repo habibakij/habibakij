@@ -16,7 +16,7 @@
 <!-- ABOUT ME -->
 ## 🧑‍💻 Executive Summary & Engineering Mindset
 
-I am a **Sr. Mobile Application Developer** specialized in engineering high-performance, scalable, and secure cross-platform mobile architectures. Beyond just writing code, I focus on the holistic lifecycle of software engineering—from strict structural design to automated deployment pipelines and UI/UX precision.
+a **Sr. Mobile Engineer** specialized in high-performance, scalable, and secure cross-platform mobile architectures. Beyond just writing code, I focus on the holistic lifecycle of software engineering—from strict structural design to automated deployment pipelines and UI/UX precision.
 
 Driven by **SOLID principles** and **Clean Architecture**, my ultimate career trajectory is targeted toward **Software Architecture**. I bridge the gap between complex business requirements and robust technical execution, ensuring codebases remain maintainable, testable, and highly optimized for international market scales.
 
